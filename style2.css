@@ -1,0 +1,52 @@
+/* style2.css */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f2f2f2;
+}
+
+.container {
+    width: 300px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+    background-color: #e6e6fa; /* Light violet background */
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #4b0082; /* Dark violet color */
+}
+
+form input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.btn input[type="submit"], .btn input[type="reset"] {
+    width: 48%;
+    padding: 10px;
+    margin: 10px 1%;
+    border: none;
+    border-radius: 5px;
+    background-color: #4b0082; /* Dark violet color */
+    color: white;
+    cursor: pointer;
+}
+
+.btn input[type="reset"] {
+    background-color: #9400d3; /* Dark violet color */
+}
+
+.btn input[type="submit"]:hover, .btn input[type="reset"]:hover {
+    opacity: 0.8;
+}
+

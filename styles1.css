@@ -1,0 +1,43 @@
+
+body {
+    background-color: whitesmoke;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.container {
+    margin-left: 19%;
+    color: white;
+    width: 600px;
+    background-color: #4e0476;
+    padding: 20px; /* Agregar un poco de espacio interno */
+    border-radius: 10pxS; /* Bordes redondeados */
+}
+
+SPAN{
+    background-color: rgba(181, 20, 221, 0.993);
+}
+img{
+border-radius: 150px;
+ margin-left: 150px ;
+}
+
+table {
+    margin-left: 50px;
+    width: 80%;
+    border-collapse: collapse;
+    margin-top: 20px; /* Ajustar el margen superior */
+}
+
+th, td {
+    border: 4px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #a047d1;
+}
+
+h2 {
+    color: white;
+}

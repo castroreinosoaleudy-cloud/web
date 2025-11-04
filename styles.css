@@ -1,0 +1,94 @@
+body{
+  background:skyblue;
+  Color:black;
+  font-family: arial;
+}
+.container{
+  background-color: white;
+  height: auto;
+  width:350px;
+  margin-left: 350px;
+  border-radius: 30px;
+  
+}
+
+form{
+  margin-bottom: 15px;
+  color:black;
+  margin-left: 55px;
+}
+
+input{
+  margin-bottom: 20px;
+  display: block;
+  background-color:greenyellow;
+  padding: 15px;
+  border-radius: 25px;
+  outline: green solid 1px;
+  border: none;
+}
+.en{
+  margin-top: 30px;
+  margin-bottom: 10px;
+  padding: 10px;
+  width:95px
+  
+}
+.btn button{
+  margin-left: 50px;
+  text-align: center;
+  display: inline;
+  background-color: green;
+  padding: 10px;
+  width:100px;
+  border: #39ff14 solid 5px;
+  margin-bottom: 10px;
+  
+}
+button:hover{
+  background-color: green;
+  color:white;
+  border-radius:25px;
+  border: seagreen; solid 5px;
+}
+
+textarea{
+  background-color: greenyellow;
+  padding: 30px;
+  height: 80px;
+  width:200px;
+}
+h1{
+  text-align: center
+}
+.neon{
+  text-align: center;
+}
+.neon {
+    font-size: 2em; /* Tamaño de fuente grande */
+    color: #39ff14; /* Color neón verde */
+    text-shadow: 
+        0 0 5px #000000, 
+        0 0 10px #000000, 
+        0 0 15px #000000, 
+        0 0 20px #00ff00, 
+        0 0 30px #00ff00, 
+        0 0 40px #00ff00, 
+        0 0 50px #696969; /* Efecto de resplandor neón */
+
+    animation: pulse-animation 1.5s infinite alternate; /* Animación de pulso */
+}
+
+@keyframes pulse-animation {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.1);
+    }
+}
+h6{
+    color: white;
+}
+
+
